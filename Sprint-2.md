@@ -5,9 +5,13 @@ The primary goal of this sprint is to have a complete and functional database wi
 List of storied planned to be complete:
 
 Homepage/Login- Ezra/Shojib-10
+
 Profile Page - Sunny/Mustafa-10
+
 Database - Ezra/Shojib-10
+
 Smart Contract - Mustafa - 10
+
 Expect 10-15 hours per student
 
 We have four team members - So 40 hours will be put in by the team for this sprint
