@@ -19,25 +19,39 @@ Sprint 1:
 
  Prevention-
  https://github.com/WSU-4110/LifeStyle-/issues/20
+
  Security https://github.com/WSU-4110/LifeStyle-/issues/20
 
 Sprint 2
 
 Login/HomePage -
 https://github.com/WSU-4110/LifeStyle-/issues/1
+
 https://github.com/WSU-4110/LifeStyle-/issues/14
+
 Profile Page -
 https://github.com/WSU-4110/LifeStyle-/issues/15
+
 https://github.com/WSU-4110/LifeStyle-/issues/16
+
 Database
 https://github.com/WSU-4110/LifeStyle-/issues/21
+
 https://github.com/WSU-4110/LifeStyle-/issues/17
+
 https://github.com/WSU-4110/LifeStyle-/issues/5
+
 https://github.com/WSU-4110/LifeStyle-/issues/4
+
 Smart Contract
 https://github.com/WSU-4110/LifeStyle-/issues/6
+
 https://github.com/WSU-4110/LifeStyle-/issues/7
+
 https://github.com/WSU-4110/LifeStyle-/issues/8
+
 https://github.com/WSU-4110/LifeStyle-/issues/9
+
 https://github.com/WSU-4110/LifeStyle-/issues/2
+
 https://github.com/WSU-4110/LifeStyle-/issues/3
