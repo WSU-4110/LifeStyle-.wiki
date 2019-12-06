@@ -11,39 +11,16 @@ Total sprint hours = 56 hours
 
 
 
-Reliability - https://github.com/WSU-4110/LifeStyle-/issues/19
-
-Prevention- https://github.com/WSU-4110/LifeStyle-/issues/20
-
-Security https://github.com/WSU-4110/LifeStyle-/issues/20
-
-
 Sprint 3
+Ezra/Shojib (Database)
+(Post Media)https://github.com/WSU-4110/LifeStyle-/issues/4
+Ezra (security) https://github.com/WSU-4110/LifeStyle-/issues/21
+Shojib(privacy) https://github.com/WSU-4110/LifeStyle-/issues/17
+Shojib(Share)https://github.com/WSU-4110/LifeStyle-/issues/13
+Sunny(follow)https://github.com/WSU-4110/LifeStyle-/issues/5
+Sunny(Edit Account)(Post Media)https://github.com/WSU-4110/LifeStyle-/issues/16
+Mustafa(Search Filter)https://github.com/WSU-4110/LifeStyle-/issues/11
+Mustafa(gain currency)https://github.com/WSU-4110/LifeStyle-/issues/8
+Mustafa (Transferring currency)https://github.com/WSU-4110/LifeStyle-/issues/9
 
-Login/HomePage - https://github.com/WSU-4110/LifeStyle-/issues/1
 
-https://github.com/WSU-4110/LifeStyle-/issues/14
-
-Profile Page - https://github.com/WSU-4110/LifeStyle-/issues/15
-
-https://github.com/WSU-4110/LifeStyle-/issues/16
-
-Database https://github.com/WSU-4110/LifeStyle-/issues/21
-
-https://github.com/WSU-4110/LifeStyle-/issues/17
-
-https://github.com/WSU-4110/LifeStyle-/issues/5
-
-https://github.com/WSU-4110/LifeStyle-/issues/4
-
-Smart Contract https://github.com/WSU-4110/LifeStyle-/issues/6
-
-https://github.com/WSU-4110/LifeStyle-/issues/7
-
-https://github.com/WSU-4110/LifeStyle-/issues/8
-
-https://github.com/WSU-4110/LifeStyle-/issues/9
-
-https://github.com/WSU-4110/LifeStyle-/issues/2
-
-https://github.com/WSU-4110/LifeStyle-/issues/3
