@@ -16,46 +16,27 @@ Expect 10-15 hours per student
 
 We have four team members - So 40 hours will be put in by the team for this sprint
 Breaking stories into specific tasks
-Sprint 1:
 
- Reliability -
- https://github.com/WSU-4110/LifeStyle-/issues/19
-
- Prevention-
- https://github.com/WSU-4110/LifeStyle-/issues/20
-
- Security https://github.com/WSU-4110/LifeStyle-/issues/20
 
 Sprint 2
 
-Login/HomePage -
-https://github.com/WSU-4110/LifeStyle-/issues/1
 
-https://github.com/WSU-4110/LifeStyle-/issues/14
 
-Profile Page -
-https://github.com/WSU-4110/LifeStyle-/issues/15
+Ezra(Create Account) https://github.com/WSU-4110/LifeStyle-/issues/1
 
-https://github.com/WSU-4110/LifeStyle-/issues/16
+Shojib(Login) https://github.com/WSU-4110/LifeStyle-/issues/14
+
+
+Mustafa (View user page) https://github.com/WSU-4110/LifeStyle-/issues/15
+
+Sunny (edit account) https://github.com/WSU-4110/LifeStyle-/issues/16
 
 Database
-https://github.com/WSU-4110/LifeStyle-/issues/21
+Ezra (security) https://github.com/WSU-4110/LifeStyle-/issues/21
 
-https://github.com/WSU-4110/LifeStyle-/issues/17
+Shojib(privacy) https://github.com/WSU-4110/LifeStyle-/issues/17
 
-https://github.com/WSU-4110/LifeStyle-/issues/5
 
-https://github.com/WSU-4110/LifeStyle-/issues/4
+Mustafa (Like/love post)https://github.com/WSU-4110/LifeStyle-/issues/2
 
-Smart Contract
-https://github.com/WSU-4110/LifeStyle-/issues/6
-
-https://github.com/WSU-4110/LifeStyle-/issues/7
-
-https://github.com/WSU-4110/LifeStyle-/issues/8
-
-https://github.com/WSU-4110/LifeStyle-/issues/9
-
-https://github.com/WSU-4110/LifeStyle-/issues/2
-
-https://github.com/WSU-4110/LifeStyle-/issues/3
+Mustafa (Comment)https://github.com/WSU-4110/LifeStyle-/issues/3
